@@ -28,7 +28,7 @@ remove_invalid_data <- function(df) {
   
   # Stop if no target columns exist
   if (length(cols_in_df) == 0) {
-    message("ℹ️ No target columns (C1-C50) found. No changes made.")
+    message("No target columns (C1-C50) found. No changes made.")
     return(df)
   }
   
@@ -47,11 +47,11 @@ remove_invalid_data <- function(df) {
   num_removed <- sum(rows_are_constant_sans_na)
   
   if (num_removed > 0) {
-    message(paste("🗑️ Removed", num_removed, "rows where non-NA values were constant across columns", 
+    message(paste("Removed", num_removed, "rows where non-NA values were constant across columns", 
                   paste(cols_in_df, collapse=", ")))
     df_final <- df[!rows_are_constant_sans_na, ]
   } else {
-    message("👍 No rows found with constant non-NA values across the specified columns.")
+    message("No rows found with constant non-NA values across the specified columns.")
     df_final <- df
   }
   

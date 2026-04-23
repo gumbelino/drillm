@@ -7,3 +7,13 @@ billing/
 llm_data/*
 llm_data_*/*
 analysis/LLM_perm_data.csv
+test*
+pt2/test*
+analysis_2025_old/
+sources/
+.RDataTmp
+landing.html
+pnas_2026/text
+pnas_2026/*.docx
+pnas_2026/*.zip
+pnas_2026/.*
