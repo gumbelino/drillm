@@ -28,3 +28,8 @@ Step 5. Run setup script
 
 install pip
 install pyenv
+
+## Dataset
+
+- For an alternative version of the human dataset, see [Niemeyer et al. (2024)](https://www.doi.org/10.1017/S0003055423000023).
+
